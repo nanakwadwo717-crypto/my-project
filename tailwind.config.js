@@ -1,0 +1,95 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        navy: {
+          DEFAULT: '#101B36',
+          50: '#F5F8FC',
+          100: '#E6ECF6',
+          200: '#C9D6EC',
+          300: '#9FB2D6',
+          400: '#5D779F',
+          500: '#3A5078',
+          600: '#2A3B5C',
+          700: '#1D2C4B',
+          800: '#101B36',
+          900: '#0B1226',
+          950: '#070D1C',
+        },
+        royal: {
+          DEFAULT: '#2563EB',
+          50: '#EFF5FF',
+          100: '#DBE8FE',
+          200: '#BFD7FE',
+          300: '#93BBFD',
+          400: '#6096FA',
+          500: '#3B78F6',
+          600: '#2563EB',
+          700: '#1D4FD7',
+          800: '#1E40AF',
+          900: '#1E3A8A',
+        },
+        cyan: {
+          DEFAULT: '#38BDF8',
+        },
+        violet: {
+          DEFAULT: '#8065E8',
+          50: '#F3F1FE',
+          100: '#E9E4FC',
+          200: '#D4CCF9',
+          300: '#B7A9F3',
+          400: '#9C88EE',
+          500: '#8065E8',
+          600: '#6C4FD9',
+          700: '#5A3FC4',
+          800: '#4A34A0',
+          900: '#3C2B80',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+      },
+      backgroundImage: {
+        'gradient-royal': 'linear-gradient(135deg, #2563EB 0%, #8065E8 100%)',
+        'gradient-royal-soft': 'linear-gradient(135deg, #EFF5FF 0%, #F3F1FE 100%)',
+        'gradient-hero': 'radial-gradient(ellipse 80% 60% at 70% 20%, rgba(128,101,232,0.35) 0%, rgba(16,27,54,0) 70%), radial-gradient(ellipse 60% 50% at 20% 80%, rgba(37,99,235,0.3) 0%, rgba(16,27,54,0) 70%)',
+        'gradient-card': 'linear-gradient(160deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.03) 100%)',
+        'gradient-text': 'linear-gradient(90deg, #3B78F6 0%, #8065E8 100%)',
+      },
+      boxShadow: {
+        soft: '0 1px 3px rgba(16,27,54,0.06), 0 8px 24px rgba(16,27,54,0.06)',
+        lift: '0 4px 12px rgba(16,27,54,0.08), 0 16px 40px rgba(16,27,54,0.10)',
+        glow: '0 0 0 1px rgba(59,120,246,0.25), 0 8px 32px rgba(59,120,246,0.20)',
+      },
+      keyframes: {
+        'fade-up': {
+          '0%': { opacity: '0', transform: 'translateY(16px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0)' },
+          '50%': { transform: 'translateY(-10px)' },
+        },
+        'flip-float': {
+          '0%': { transform: 'translateY(0) rotateY(0deg)' },
+          '18%': { transform: 'translateY(-14px) rotateY(0deg)' },
+          '32%': { transform: 'translateY(-14px) rotateY(180deg)' },
+          '68%': { transform: 'translateY(-14px) rotateY(180deg)' },
+          '82%': { transform: 'translateY(0) rotateY(360deg)' },
+          '100%': { transform: 'translateY(0) rotateY(360deg)' },
+        },
+      },
+      animation: {
+        'fade-up': 'fade-up 0.6s ease-out both',
+        'float-slow': 'float 6s ease-in-out infinite',
+        'float-slower': 'float 8s ease-in-out infinite',
+        'flip-float': 'flip-float 14s ease-in-out infinite',
+        'flip-float-alt': 'flip-float 17s ease-in-out infinite reverse',
+      },
+    },
+  },
+  plugins: [],
+};
